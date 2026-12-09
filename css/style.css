@@ -24,6 +24,7 @@
   --color-navy: #14263D;        /* Primary - Midnight Navy */
   --color-ivory: #F7F4EC;       /* Background - Ivory */
   --color-champagne: #C3AF89;   /* Accent - Champagne (use sparingly) */
+  --color-champagne-deep: #8E7648; /* Deeper champagne for small numerals on ivory (accessible contrast) */
   --color-slate: #59616C;       /* Secondary text - Slate */
   --color-charcoal: #252525;    /* Primary text - Charcoal */
   --color-white: #FFFFFF;
@@ -598,7 +599,7 @@ a:hover {
   font-family: var(--font-heading);
   font-size: 1.1rem;
   font-style: italic;
-  color: var(--color-champagne);
+  color: var(--color-champagne-deep);
 }
 
 .expertise-item h3 {
@@ -677,7 +678,7 @@ a:hover {
   font-family: var(--font-heading);
   font-size: 1.1rem;
   font-style: italic;
-  color: var(--color-champagne);
+  color: var(--color-champagne-deep);
 }
 
 .project-category {
