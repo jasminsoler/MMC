@@ -3,7 +3,7 @@
 A four-page static portfolio website built with HTML5, CSS3 and a small amount of plain JavaScript.
 It was made for MMC2121 Writing Fundamentals for Communicators and is designed for continued professional use.
 
-**Status:** All content is final. The site is ready for review and has **not** been published yet.
+**Status:** All content is final. The site is ready for review and has **not** been published yet. Last updated December 8, 2026.
 
 ---
 
@@ -50,7 +50,7 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 - Search a page for **`EDIT:`** (Ctrl+F or Cmd+F). Comments marked this way sit above the main text you might want to update.
 - Change only the words *between* tags. For example, in `<p>Some text</p>`, keep `<p>` and `</p>`.
 - **Footer:** each page has its own copy of the footer. To change your email or title everywhere at once, use **Edit → Replace in Files** in VS Code (Ctrl+Shift+H or Cmd+Shift+H). Your phone number appears only on the Contact page.
-- **Colors and fonts** are set once, at the top of `css/style.css` under **1. DESIGN VARIABLES**.
+- **Colors and fonts** are set once, at the top of `css/style.css` under **1. DESIGN VARIABLES**. `--color-champagne-deep` is a slightly deeper champagne used only for the small numerals (01–05 and i.–viii.), so they're easier to read.
 
 ---
 
@@ -78,6 +78,10 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 ## 5. Publishing with GitHub Pages
 
 > Do these steps yourself once you approve the final version. Nothing has been published.
+
+### Before you start
+- You need a free GitHub account. If you don't have one, go to **github.com**, click **Sign up** and use your student email.
+- Unzip **Jasmin-Soler-Portfolio-FINAL.zip** first. You'll upload the files inside the `portfolio` folder, not the ZIP itself.
 
 ### A. Create the repository
 1. Sign in at **github.com** with your student account.
@@ -126,36 +130,86 @@ Edit the files on your computer. In the repository, click **Add file → Upload 
 
 ---
 
-## 6. MMC2121 assignment compliance checklist
+## 6. MMC2121 assignment compliance report
 
-| Requirement | Status |
+Compared against the original project brief, the "PROJECT: MMC2121 Professional Portfolio Website" instructions. Quoted text is the brief's exact wording. Your professor's own rubric was not available, so check it separately.
+
+**Key:** ✅ Met · ⚠️ Met with a note, or changed at your direction · ❌ Not on the site · ⬜ Your step
+
+### Pages and content
+
+| Assignment wording | Status | Notes / concerns |
+|---|---|---|
+| "Create exactly four primary pages." | ✅ | About, Projects, Resume, Contact |
+| "Site title: Jasmin Soler \| Communications Portfolio" | ✅ | In the header and the homepage `<title>` |
+| "Professional hero section" / "One-sentence tagline describing who I am and what I do" | ✅ | Your approved tagline |
+| "Professional headshot placeholder" | ✅ | Replaced with your real headshot |
+| "Three-sentence biography addressing who I am, what I do best and what opportunities I am seeking" | ✅ | Your approved three sentences |
+| "Areas of expertise" | ✅ | Eight areas |
+| "View My Work button" / "Contact Me button" | ✅ | |
+| "Use clearly labeled placeholders for information I have not provided." | ✅ | All information has been provided, so no placeholders remain |
+| "showcasing three to five work samples" | ⚠️ | Five samples. They are **case studies with conceptual graphics**, not original writing samples |
+| "Build five customizable project sections using the following working titles: 1. Rover on the Rocks Photo Essay 2. Automotive Blog Article 3. Press Release 4. Digital Media Campaign Proposal 5. Corporate Newsletter" | ⚠️ | Replaced, at your direction, with five Warren Henry Auto Group projects. If these working titles are required class assignments, they are **not** on the site |
+| "Project thumbnail placeholder" | ✅ | Five conceptual graphics |
+| "Project title" / "Project category" / "Skills demonstrated" | ✅ | |
+| "Three- to five-sentence description placeholder" | ✅ | Four sentences each |
+| "View Project link" | ⚠️ | Not included, because no external project links exist. Each project has a View Case Study link instead |
+| "Optional downloadable PDF link" | ✅ | One case-study PDF per project |
+| "The project layout should remain visually consistent if I remove one or two samples." | ✅ | Tested by removing two projects; the layout stays balanced |
+| "Do not invent project results, statistics or accomplishments." | ✅ | Results are stated only as intended objectives |
+| Resume: "Professional summary" | ⚠️ | The Professional Overview introduction serves as a short summary |
+| Resume: "Work experience" / "Education" | ✅ | |
+| Resume: "Technical skills" / "Professional skills" | ❌ | Not on the Resume page. Skills appear on the About page and in the project tags |
+| Resume: "Certifications" | ❌ | None were provided, so none are listed |
+| Resume: "Download Resume button" / "should reference assets/documents/resume.pdf" | ❌ | Removed at your direction; there is no resume PDF |
+| Contact: "Short introductory message" | ✅ | |
+| Contact: "Professional email placeholder" | ✅ | Your real email, as a mailto link |
+| Contact: "LinkedIn profile placeholder" / "Location placeholder" | ⚠️ | Removed at your direction |
+| Contact: "Career opportunities and interests" / "Email Me button" | ✅ | |
+| "Do not create a contact form that falsely appears to submit messages. Use a mailto link instead." | ✅ | No form |
+
+### Navigation, footer and design
+
+| Assignment wording | Status | Notes / concerns |
+|---|---|---|
+| "Every page must have the same navigation menu: About \| Projects \| Resume \| Contact" | ✅ | |
+| "Highlight the currently active page." | ✅ | |
+| "consistent footer containing my name, professional title, copyright information and optional LinkedIn and email links" | ✅ | Email included; LinkedIn was optional and removed at your direction |
+| Color palette (Navy, Ivory, Champagne, Slate, Charcoal) / "Use champagne accents sparingly." | ✅ | A deeper champagne (#8E7648) is used only for the small numerals, for readability |
+| "Headings: Cormorant Garamond" / "Body: Open Sans" / "Navigation: Open Sans with subtle letter spacing" / "Include appropriate fallback fonts." | ✅ | |
+| "Generous white space," "Thin decorative dividers," "Subtle hover effects," "Minimal animations," "No excessive gradients, shadows or decorative elements" | ✅ | |
+| "Responsive mobile navigation" | ✅ | |
+| "Accessible color contrast" | ✅ ⚠️ | Body text 5.2:1 to 13.9:1. The decorative numerals are now 3.6–4.0:1, which passes the 3:1 level for large text but not the 4.5:1 level for small text |
+
+### Technical requirements
+
+| Assignment wording | Status | Notes / concerns |
+|---|---|---|
+| "HTML5," "CSS3," "Vanilla JavaScript, only when necessary," "Semantic HTML" / no frameworks | ✅ | |
+| "The website must function as a static website on GitHub Pages." | ✅ | Tested on a local web server; not yet tested live |
+| "All pages must be responsive across desktop, tablet and mobile devices." / "Avoid horizontal scrolling on mobile devices." | ✅ | Tested at 1440, 820 and 390 px |
+| "Use relative file paths compatible with GitHub Pages project repositories." | ✅ | |
+| "Use a single external CSS stylesheet." / "Use a single external JavaScript file if necessary." | ✅ | |
+| "Include descriptive image alt text placeholders." | ✅ | Final alt text on every image |
+| "Include accessible navigation and keyboard focus states." | ✅ | |
+| "Include unique page titles and meta descriptions." / "Ensure proper heading hierarchy." | ✅ | |
+| "Do not use inline CSS unless absolutely necessary." | ✅ | None in the site pages |
+| "Use CSS variables for colors, typography and spacing." | ✅ | |
+| "Add clear HTML comments indicating where I should replace text, images and links." / "Make all placeholder content easy for a beginner to locate and edit." | ✅ | Search for `EDIT:` |
+| "Do not invent personal information, employment history, academic credentials or project outcomes." | ✅ | |
+| "Do not publish or deploy the website without my approval." | ✅ | Not published |
+| Required file structure | ✅ | Matches the brief |
+
+### Deliverables
+
+| Assignment wording | Status |
 |---|---|
-| Four pages: About (index), Projects, Resume, Contact | ✅ |
-| Professional site title: "Jasmin Soler \| Communications Portfolio" | ✅ |
-| Same navigation on every page, with the active page highlighted | ✅ |
-| Consistent footer: name, professional title, email and copyright | ✅ |
-| About: hero, one-sentence tagline, professional headshot, three-sentence biography, areas of expertise, View My Work and Contact Me buttons | ✅ |
-| Three to five work samples (five professional projects) | ✅ ⚠️ See note 1 |
-| Three- to five-sentence description for each project (each has four) | ✅ |
-| Each project has a graphic, category, title, description, skill tags and a working case study link | ✅ |
-| Resume: Professional Overview with experience and education | ✅ ⚠️ See note 2 |
-| Contact: intro, name, title, phone (tel link), email (mailto link), interests, Email Me button, no fake form | ✅ |
-| HTML5, CSS3, vanilla JS only; no frameworks or build tools | ✅ |
-| One external stylesheet and one external script; no inline CSS | ✅ |
-| CSS variables for colors, typography and spacing | ✅ |
-| Approved palette and fonts (Cormorant Garamond / Open Sans) with fallbacks | ✅ |
-| Responsive at desktop, tablet and phone sizes, with no horizontal scrolling | ✅ |
-| Semantic HTML, one H1 per page, logical heading order | ✅ |
-| Unique page titles and meta descriptions | ✅ |
-| Alt text, skip link, visible keyboard focus, accessible mobile menu | ✅ |
-| Relative, lowercase file paths compatible with GitHub Pages | ✅ |
-| No invented accomplishments, statistics or outcomes | ✅ |
-| Project 05 identified as In Development | ✅ |
-| Published to GitHub Pages and URL submitted in D2L | ⬜ Your final step |
-
-**Note 1 (work samples):** the five work samples are *portfolio case studies with conceptual graphics*, not original work artifacts such as the actual newsletter or published articles. If your professor expects original samples, check before submitting. You could add approved links or files as "View Project" links (see section 4).
-
-**Note 2 (resume):** the original assignment brief listed summary, experience, education, skills and certifications sections plus a downloadable resume. You later chose a concise Professional Overview with no PDF download. If the rubric requires those sections, confirm with your professor.
+| 1–4. Source code for all four pages, stylesheet, JavaScript, organized folder | ✅ |
+| 5. "Downloadable ZIP containing all website files" | ✅ |
+| 6–7. README with editing instructions and instructions for replacing images and documents | ✅ (sections 2–4) |
+| 8. "Step-by-step instructions for publishing through GitHub Pages" | ✅ (section 5) |
+| 9. "A checklist confirming compliance with my MMC2121 assignment requirements" | ✅ (this section) |
+| Publish to GitHub Pages and submit the URL in D2L | ⬜ |
 
 ---
 
