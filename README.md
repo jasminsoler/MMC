@@ -152,7 +152,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Build five customizable project sections using the following working titles: 1. Rover on the Rocks Photo Essay 2. Automotive Blog Article 3. Press Release 4. Digital Media Campaign Proposal 5. Corporate Newsletter" | ⚠️ | Replaced, at your direction, with five Warren Henry Auto Group projects. If these working titles are required class assignments, they are **not** on the site |
 | "Project thumbnail placeholder" | ✅ | Five conceptual graphics |
 | "Project title" / "Project category" / "Skills demonstrated" | ✅ | |
-| "Three- to five-sentence description placeholder" | ✅ | Four sentences each |
+| "Three- to five-sentence description placeholder" | ✅ | Five sentences each, the last being the approved Results & Lessons Learned sentence |
 | "View Project link" | ⚠️ | Not included, because no external project links exist. Each project has a View Case Study link instead |
 | "Optional downloadable PDF link" | ✅ | One case-study PDF per project |
 | "The project layout should remain visually consistent if I remove one or two samples." | ✅ | Tested by removing two projects; the layout stays balanced |
