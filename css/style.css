@@ -32,10 +32,13 @@
   --color-panel: #EFEAE0;       /* Slightly deeper ivory for panels */
 
   /* Typography */
-  --font-heading: "Cormorant Garamond", "Garamond", "Baskerville", "Times New Roman", serif;
-  --font-body: "Open Sans", "Helvetica Neue", Arial, sans-serif;
-  --tracking-nav: 0.14em;       /* Subtle letter spacing for navigation */
-  --tracking-label: 0.2em;      /* Small caps-style labels */
+  --font-heading: "Bodoni Moda", "Bodoni 72", "Didot", "Playfair Display", Georgia, serif;   /* Names, page titles, major headings */
+  --font-accent: "Cormorant Garamond", "Garamond", "Palatino Linotype", Georgia, serif;      /* Italic statements and editorial accents */
+  --font-body: "Libre Baskerville", "Baskerville", "Baskerville Old Face", Georgia, serif;   /* Paragraphs and descriptions */
+  --font-ui: "Open Sans", "Helvetica Neue", Arial, sans-serif;                               /* Navigation, buttons, dates, labels */
+  --tracking-nav: 0.16em;       /* Letter spacing for navigation */
+  --tracking-label: 0.22em;     /* Small caps-style labels */
+  --tracking-heading: 0.03em;   /* Gentle tracking for Bodoni headings */
 
   /* Spacing scale */
   --space-1: 0.5rem;
@@ -72,8 +75,8 @@ body {
   background-color: var(--color-ivory);
   color: var(--color-charcoal);
   font-family: var(--font-body);
-  font-size: 1rem;
-  line-height: 1.75;
+  font-size: 0.95rem;
+  line-height: 1.9;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden; /* prevents sideways scrolling on phones */
 }
@@ -132,26 +135,28 @@ h3,
 h4 {
   margin: 0 0 var(--space-2);
   font-family: var(--font-heading);
-  font-weight: 500;
-  line-height: 1.15;
+  font-weight: 600;
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 28; /* sturdier hairlines than Bodoni's display cut, so headings stay legible */
+  letter-spacing: var(--tracking-heading);
+  line-height: 1.18;
   color: var(--color-navy);
 }
 
 h1 {
-  font-size: clamp(2.6rem, 6vw, 4.25rem);
-  letter-spacing: -0.005em;
+  font-size: clamp(2.5rem, 6vw, 4.25rem);
 }
 
 h2 {
-  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
 }
 
 h3 {
-  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+  font-size: clamp(1.3rem, 2.3vw, 1.65rem);
 }
 
 h4 {
-  font-size: 1.25rem;
+  font-size: 1.15rem;
 }
 
 p {
@@ -159,10 +164,11 @@ p {
 }
 
 .lead {
-  font-family: var(--font-heading);
-  font-size: clamp(1.35rem, 2.4vw, 1.65rem);
+  font-family: var(--font-accent);
+  font-size: clamp(1.45rem, 2.6vw, 1.85rem);
   font-style: italic;
-  line-height: 1.5;
+  font-weight: 500;
+  line-height: 1.45;
   color: var(--color-slate);
 }
 
@@ -170,7 +176,7 @@ p {
 .eyebrow {
   display: block;
   margin-bottom: var(--space-2);
-  font-family: var(--font-body);
+  font-family: var(--font-ui);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: var(--tracking-label);
@@ -187,36 +193,6 @@ p {
   background: var(--color-champagne);
 }
 
-.divider--center {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* Ornamental divider: thin line with small diamond */
-.ornament {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 0 var(--gutter);
-}
-
-.ornament::before,
-.ornament::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--color-rule);
-}
-
-.ornament span {
-  width: 7px;
-  height: 7px;
-  border: 1px solid var(--color-champagne);
-  transform: rotate(45deg);
-}
-
 /* ---------- 4. LAYOUT HELPERS ---------- */
 .container {
   width: 100%;
@@ -227,15 +203,6 @@ p {
 
 .section {
   padding: var(--space-7) 0;
-}
-
-.section--panel {
-  background: var(--color-panel);
-}
-
-.section-header {
-  max-width: var(--max-width-text);
-  margin-bottom: var(--space-5);
 }
 
 /* Page title band used on interior pages */
@@ -265,7 +232,7 @@ a:hover {
   display: inline-block;
   padding: 0.95rem 2rem;
   border: 1px solid var(--color-navy);
-  font-family: var(--font-body);
+  font-family: var(--font-ui);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: var(--tracking-nav);
@@ -304,6 +271,7 @@ a:hover {
 
 /* Understated text link with arrow */
 .text-link {
+  font-family: var(--font-ui);
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -341,7 +309,8 @@ a:hover {
 
 .site-title {
   font-family: var(--font-heading);
-  font-size: 1.4rem;
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
   font-weight: 500;
   line-height: 1.2;
   color: var(--color-ivory);
@@ -358,7 +327,10 @@ a:hover {
 }
 
 .site-title .site-title__sub {
+  font-family: var(--font-accent);
+  font-size: 1.15em;
   font-style: italic;
+  letter-spacing: 0.01em;
   color: #D9D2C3;
 }
 
@@ -369,6 +341,7 @@ a:hover {
 }
 
 .nav-list a {
+  font-family: var(--font-ui);
   position: relative;
   display: inline-block;
   padding: var(--space-1) 0;
@@ -417,7 +390,7 @@ a:hover {
   border: 0;
   background: none;
   color: var(--color-ivory);
-  font-family: var(--font-body);
+  font-family: var(--font-ui);
   font-size: 0.72rem;
   letter-spacing: var(--tracking-nav);
   text-transform: uppercase;
@@ -460,6 +433,7 @@ a:hover {
   background: var(--color-navy);
   color: #D9D2C3;
   font-size: 0.875rem;
+  font-family: var(--font-ui);
 }
 
 .footer-inner {
@@ -475,7 +449,8 @@ a:hover {
 .footer-name {
   margin: 0;
   font-family: var(--font-heading);
-  font-size: 1.75rem;
+  letter-spacing: 0.04em;
+  font-size: 1.6rem;
   color: var(--color-ivory);
 }
 
@@ -521,104 +496,84 @@ a:hover {
 }
 
 /* ---------- 8. PAGE: ABOUT (HOME) ---------- */
+/* Minimal, centered welcome page */
 .hero {
-  padding: var(--space-7) 0;
+  padding: var(--space-7) 0 var(--space-5);
+  text-align: center;
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 1fr;
-  align-items: center;
-  gap: var(--space-6);
+.hero-inner {
+  max-width: 820px;
+}
+
+.hero .eyebrow {
+  margin-bottom: var(--space-3);
 }
 
 .hero h1 {
   margin-bottom: var(--space-3);
+  font-size: clamp(2.75rem, 7.5vw, 5rem);
+  letter-spacing: 0.04em;
 }
 
 .hero .lead {
-  max-width: 34ch;
+  max-width: 30ch;
+  margin: 0 auto;
 }
 
-/* Framed headshot with offset hairline border */
-.portrait {
-  position: relative;
-  max-width: 400px;
-  margin: 0 0 0 auto;
-}
-
-.portrait::before {
-  content: "";
-  position: absolute;
-  inset: 18px -18px -18px 18px;
-  border: 1px solid var(--color-champagne);
-  z-index: 0;
-}
-
-.portrait img {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: 50% 25%; /* keeps the face in frame when the 4:5 frame trims the photo */
+.hero .btn-group {
+  justify-content: center;
 }
 
 .bio {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: var(--space-6);
-}
-
-.bio p {
-  font-size: 1.075rem;
-}
-
-.expertise-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr); /* 8 areas = 2 even rows of 4 */
-  border-top: 1px solid var(--color-rule);
-  border-left: 1px solid var(--color-rule);
-  list-style: none;
-}
-
-.expertise-item {
-  padding: var(--space-4);
-  border-right: 1px solid var(--color-rule);
-  border-bottom: 1px solid var(--color-rule);
-  transition: background-color var(--transition);
-}
-
-.expertise-item:hover {
-  background: var(--color-ivory);
-}
-
-.expertise-num {
-  display: block;
-  margin-bottom: var(--space-2);
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  font-style: italic;
-  color: var(--color-champagne-deep);
-}
-
-.expertise-item h3 {
-  font-size: 1.35rem;
-  margin-bottom: var(--space-1);
-}
-
-.expertise-item p {
-  margin: 0;
-  font-size: 0.925rem;
-  color: var(--color-slate);
-}
-
-.cta-band {
+  max-width: 680px;
+  margin: 0 auto;
   text-align: center;
 }
 
-.cta-band .btn-group {
-  justify-content: center;
+.bio .divider {
+  margin: var(--space-3) auto;
+}
+
+.bio p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.section--bio {
+  padding: var(--space-6) 0 var(--space-7);
+}
+
+/* Geometric champagne divider (shared by the About and Resume pages) */
+.geo-divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 18px;
+}
+
+.geo-divider--narrow {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.geo-divider::before,
+.geo-divider::after {
+  content: "";
+  flex: 0 0 56px;
+  height: 18px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 18'%3E%3Cg fill='none' stroke='%23C3AF89' stroke-width='1'%3E%3Cpath d='M0 .5H18L37 9 56 .5'/%3E%3Cpath d='M0 17.5H18L37 9 56 17.5'/%3E%3Cpath d='M37 4.5 41.5 9 37 13.5 32.5 9Z'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / 56px 18px;
+}
+
+.geo-divider::after {
+  transform: scaleX(-1);
+}
+
+.geo-divider span {
+  flex: 1;
+  height: 18px;
+  border-top: 1px solid var(--color-champagne);
+  border-bottom: 1px solid var(--color-champagne);
 }
 
 /* ---------- 9. PAGE: PROJECTS ---------- */
@@ -675,13 +630,15 @@ a:hover {
 }
 
 .project-number {
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
+  font-family: var(--font-accent);
+  font-size: 1.3rem;
+  font-weight: 600;
   font-style: italic;
   color: var(--color-champagne-deep);
 }
 
 .project-category {
+  font-family: var(--font-ui);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: var(--tracking-label);
@@ -696,17 +653,19 @@ a:hover {
   padding: 0.1rem 0.6rem;
   line-height: 1.6;
   border: 1px solid var(--color-champagne);
-  font-family: var(--font-heading);
-  font-size: 0.9rem;
+  font-family: var(--font-accent);
+  font-size: 1.05rem;
+  font-weight: 600;
   font-style: italic;
   color: var(--color-navy);
 }
 
 .project h2 {
-  font-size: clamp(1.9rem, 3.4vw, 2.4rem);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
 }
 
 .skills-label {
+  font-family: var(--font-ui);
   margin: var(--space-3) 0 var(--space-1);
   font-size: 0.72rem;
   font-weight: 600;
@@ -723,6 +682,7 @@ a:hover {
 }
 
 .tag-list li {
+  font-family: var(--font-ui);
   padding: 0.25rem 0.8rem;
   border: 1px solid var(--color-rule);
   font-size: 0.78rem;
@@ -736,7 +696,7 @@ a:hover {
   margin-top: var(--space-4);
 }
 
-/* ---------- 10. PAGE: RESUME (PROFESSIONAL OVERVIEW) & SHARED LISTS ---------- */
+/* ---------- 10. PAGE: RESUME & SHARED LISTS ---------- */
 
 .plain-list {
   padding-left: 1.1rem;
@@ -750,85 +710,149 @@ a:hover {
   color: var(--color-champagne);
 }
 
-/* Professional Overview layout (resume.html) */
-.overview-intro {
-  padding: var(--space-7) 0 var(--space-6);
-  text-align: center;
+/* A. Professional introduction: text at left, arched portrait at right */
+.resume-intro {
+  padding: var(--space-6) 0 var(--space-6);
 }
 
-.overview-intro .lead {
-  max-width: 640px;
-  margin: 0 auto;
-}
-
-/* Divider with three small diamonds, the centre one filled */
-.ornament--triple {
-  gap: 0.75rem;
-}
-
-.ornament--triple span {
-  width: 6px;
-  height: 6px;
-}
-
-.ornament--triple span:nth-child(2) {
-  width: 8px;
-  height: 8px;
-  background: var(--color-champagne);
-}
-
-.overview-grid {
+.resume-intro__grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  max-width: 920px;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: var(--space-6);
 }
 
-.overview-col {
-  padding: var(--space-2) var(--space-5);
-  text-align: center;
+.resume-intro h1 {
+  margin-bottom: var(--space-2);
+  font-size: clamp(2.9rem, 6vw, 4.6rem);
+  letter-spacing: 0.03em;
+  line-height: 1.08;
 }
 
-.overview-col + .overview-col {
-  border-left: 1px solid var(--color-rule);
-}
-
-.overview-col h2 {
-  margin-bottom: 0;
-  font-size: clamp(2.2rem, 4vw, 2.9rem);
-}
-
-.overview-col .divider {
-  margin: var(--space-2) auto var(--space-3);
-}
-
-.overview-col h3 {
-  margin-bottom: var(--space-1);
-  font-size: clamp(1.5rem, 2.4vw, 1.8rem);
-}
-
-.overview-role {
-  margin-bottom: var(--space-1);
-  font-size: 1.025rem;
-  color: var(--color-charcoal);
-}
-
-.overview-dates {
+.resume-intro__role {
   margin: 0;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
+  font-family: var(--font-accent);
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.35;
   color: var(--color-slate);
 }
 
-.overview-cta {
-  padding: 0 0 var(--space-7);
-  text-align: center;
+.resume-intro__text .divider {
+  margin: var(--space-4) 0;
 }
 
-.overview-cta .btn-group {
-  justify-content: center;
-  margin-top: 0;
+.resume-intro__text p:last-child {
+  max-width: 46ch;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.resume-portrait {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 0 0 auto;
+}
+
+/* Offset champagne arch outline behind the photograph */
+.resume-portrait::before {
+  content: "";
+  position: absolute;
+  inset: 18px -18px -18px 18px;
+  border: 1px solid var(--color-champagne);
+  border-radius: 999px 999px 0 0;
+}
+
+.resume-portrait img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1024 / 1331; /* the photograph's own proportions: nothing is cropped */
+  object-fit: cover;
+  border-radius: 999px 999px 0 0;
+}
+
+/* C. Experience and Education side by side */
+.resume-columns {
+  padding-bottom: var(--space-6);
+}
+
+.resume-columns__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.resume-columns h2,
+.resume-expertise h2 {
+  margin: var(--space-4) 0;
+  font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.resume-entry {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  column-gap: var(--space-3);
+  row-gap: 0.4rem;
+}
+
+.resume-entry h3 {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: clamp(1.3rem, 2.2vw, 1.55rem);
+}
+
+.resume-entry__role {
+  margin: 0;
+  color: var(--color-charcoal);
+}
+
+.resume-entry__dates {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-align: right;
+  white-space: nowrap;
+  color: var(--color-slate);
+}
+
+/* D. Areas of Expertise: open, compact list (no boxes, bars or ratings) */
+.resume-expertise {
+  padding-bottom: var(--space-7);
+}
+
+.expertise-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.expertise-item {
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--color-rule);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.expertise-item::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin: 0 0.7rem 0.15rem 0;
+  border: 1px solid var(--color-champagne-deep);
+  transform: rotate(45deg);
 }
 
 /* ---------- 11. PAGE: CONTACT ---------- */
@@ -853,6 +877,7 @@ a:hover {
 }
 
 .contact-details .label {
+  font-family: var(--font-ui);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: var(--tracking-label);
@@ -876,27 +901,24 @@ a:hover {
 
 /* Tablet */
 @media (max-width: 960px) {
-  .hero-grid,
-  .bio {
-    grid-template-columns: 1fr;
-    gap: var(--space-5);
-  }
-
-  .portrait {
-    margin: 0;
-    max-width: 340px;
-  }
-
-  .expertise-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .project {
     gap: var(--space-4);
   }
 
-  .overview-col {
-    padding: var(--space-2) var(--space-3);
+  /* Resume: introduction and portrait stack; Experience and Education stack */
+  .resume-intro__grid,
+  .resume-columns__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  .resume-portrait {
+    max-width: 380px;
+    margin: 0;
+  }
+
+  .expertise-list {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .contact-grid {
@@ -984,8 +1006,17 @@ a:hover {
     display: none;
   }
 
-  .expertise-grid {
+  .expertise-list {
     grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+
+  .resume-entry {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-entry__dates {
+    text-align: left;
   }
 
   .project {
@@ -995,22 +1026,6 @@ a:hover {
   /* On phones, image always sits above the text */
   .project:nth-child(even) .project-media {
     order: 0;
-  }
-
-  /* Experience stacks above Education */
-  .overview-grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-5);
-  }
-
-  .overview-col {
-    padding: 0;
-  }
-
-  .overview-col + .overview-col {
-    border-left: 0;
-    border-top: 1px solid var(--color-rule);
-    padding-top: var(--space-5);
   }
 
   .contact-details li {
@@ -1030,11 +1045,11 @@ a:hover {
     flex-direction: column;
   }
 
-  .portrait::before {
+  .resume-portrait::before {
     inset: 12px -12px -12px 12px;
   }
 
-  .portrait {
+  .resume-portrait {
     max-width: calc(100% - 12px);
   }
 
