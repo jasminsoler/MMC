@@ -32,13 +32,13 @@
   --color-panel: #EFEAE0;       /* Slightly deeper ivory for panels */
 
   /* Typography */
-  --font-heading: "Bodoni Moda", "Bodoni 72", "Didot", "Playfair Display", Georgia, serif;   /* Names, page titles, major headings */
+  --font-heading: "Libre Baskerville", "Baskerville", "Baskerville Old Face", Georgia, serif; /* Names, page titles and all headings */
   --font-accent: "Cormorant Garamond", "Garamond", "Palatino Linotype", Georgia, serif;      /* Italic statements and editorial accents */
   --font-body: "Libre Baskerville", "Baskerville", "Baskerville Old Face", Georgia, serif;   /* Paragraphs and descriptions */
   --font-ui: "Open Sans", "Helvetica Neue", Arial, sans-serif;                               /* Navigation, buttons, dates, labels */
   --tracking-nav: 0.16em;       /* Letter spacing for navigation */
   --tracking-label: 0.22em;     /* Small caps-style labels */
-  --tracking-heading: 0.03em;   /* Gentle tracking for Bodoni headings */
+  --tracking-heading: 0.01em;   /* Gentle tracking for headings */
 
   /* Spacing scale */
   --space-1: 0.5rem;
@@ -135,25 +135,20 @@ h3,
 h4 {
   margin: 0 0 var(--space-2);
   font-family: var(--font-heading);
-  font-weight: 600;
-  font-optical-sizing: none;
-  font-variation-settings: "opsz" 28; /* sturdier hairlines than Bodoni's display cut, so headings stay legible */
+  font-weight: 400;
   letter-spacing: var(--tracking-heading);
-  line-height: 1.18;
+  line-height: 1.2;
   color: var(--color-navy);
 }
 
 h1 {
-  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
 }
 
-/* Secondary and tertiary headings use Libre Baskerville for easier reading at smaller sizes */
+/* Secondary and tertiary headings: slightly looser line height, lighter tracking */
 h2,
 h3,
 h4 {
-  font-family: var(--font-body);
-  font-weight: 400;
-  font-variation-settings: normal;
   letter-spacing: 0.005em;
   line-height: 1.28;
 }
@@ -325,9 +320,9 @@ a:hover {
 
 .site-title {
   font-family: var(--font-heading);
-  font-size: 1.3rem;
-  letter-spacing: 0.04em;
-  font-weight: 500;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
+  font-weight: 400;
   line-height: 1.2;
   color: var(--color-ivory);
   text-decoration: none;
@@ -465,8 +460,8 @@ a:hover {
 .footer-name {
   margin: 0;
   font-family: var(--font-heading);
-  letter-spacing: 0.04em;
-  font-size: 1.6rem;
+  letter-spacing: 0.01em;
+  font-size: 1.45rem;
   color: var(--color-ivory);
 }
 
@@ -528,8 +523,9 @@ a:hover {
 
 .hero h1 {
   margin-bottom: var(--space-3);
-  font-size: clamp(2.75rem, 7.5vw, 5rem);
-  letter-spacing: 0.04em;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  letter-spacing: 0.01em;
+  line-height: 1.15;
 }
 
 .hero .lead {
@@ -740,9 +736,9 @@ a:hover {
 
 .resume-intro h1 {
   margin-bottom: var(--space-2);
-  font-size: clamp(2.9rem, 6vw, 4.6rem);
-  letter-spacing: 0.03em;
-  line-height: 1.08;
+  font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+  letter-spacing: 0.01em;
+  line-height: 1.15;
 }
 
 .resume-intro__role {
