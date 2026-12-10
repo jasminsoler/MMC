@@ -176,7 +176,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Highlight the currently active page." | ✅ | |
 | "consistent footer containing my name, professional title, copyright information and optional LinkedIn and email links" | ✅ | Email included; LinkedIn was optional and removed at your direction |
 | Color palette (Navy, Ivory, Champagne, Slate, Charcoal) / "Use champagne accents sparingly." | ✅ | A deeper champagne (#8E7648) is used only for the small numerals, for readability |
-| Typography (design direction) | ✅ | Final approved system: Bodoni Moda (headings and page titles), Cormorant Garamond (taglines and editorial accents), Libre Baskerville (body text) and Open Sans (navigation, buttons, dates and labels), loaded from Google Fonts with fallback fonts |
+| Typography (design direction) | ✅ | Final approved system, loaded from Google Fonts with fallback fonts: Libre Baskerville (all headings and body text), Cormorant Garamond (italic taglines and editorial accents) and Open Sans (navigation, buttons, dates and labels) |
 | "Generous white space," "Thin decorative dividers," "Subtle hover effects," "Minimal animations," "No excessive gradients, shadows or decorative elements" | ✅ | |
 | "Responsive mobile navigation" | ✅ | |
 | "Accessible color contrast" | ✅ ⚠️ | Body text 5.2:1 to 13.9:1. The decorative numerals are now 3.6–4.0:1, which passes the 3:1 level for large text but not the 4.5:1 level for small text |
