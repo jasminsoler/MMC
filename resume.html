@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- EDIT: Page title (shows in the browser tab and Google results) -->
-  <title>Professional Overview | Jasmin Soler Communications Portfolio</title>
+  <title>Resume | Jasmin Soler</title>
   <!-- EDIT: Short page description for search engines (about 150 characters) -->
   <meta name="description" content="Professional overview of Jasmin Soler: Communications Coordinator at Warren Henry Auto Group and New Media Communications student at Broward College.">
   <meta name="author" content="Jasmin Soler">
 
-  <!-- Fonts: Cormorant Garamond (headings) and Open Sans (body) from Google Fonts -->
+  <!-- Fonts: Bodoni Moda (headings), Cormorant Garamond (italic accents), Libre Baskerville (body text) and Open Sans (navigation and labels) from Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Site stylesheet (one CSS file for all pages) -->
   <link rel="stylesheet" href="css/style.css">
@@ -48,51 +48,67 @@
 
   <main id="main">
 
-    <!-- ================= SECTION 1: INTRODUCTION ================= -->
-    <section class="overview-intro" aria-labelledby="page-title">
-      <div class="container">
-        <span class="eyebrow">Professional Profile</span>
-        <h1 id="page-title">Professional Overview</h1>
-        <!-- EDIT: Professional introduction -->
-        <p class="lead">I am a communications major seeking to apply the knowledge gained through my academic studies and professional experience to further develop my career and grow within the communications and marketing industry.</p>
-      </div>
-    </section>
-
-    <!-- ================= SECTION 2: DECORATIVE DIVIDER ================= -->
-    <div class="ornament ornament--triple" aria-hidden="true"><span></span><span></span><span></span></div>
-
-    <!-- ================= SECTION 3: EXPERIENCE & EDUCATION ================= -->
-    <section class="section overview" aria-label="Experience and education">
-      <div class="container overview-grid">
-
-        <!-- EDIT: Experience -->
-        <section class="overview-col" aria-labelledby="experience-title">
-          <h2 id="experience-title">Experience</h2>
-          <hr class="divider divider--center">
-          <h3>Warren Henry Auto Group</h3>
-          <p class="overview-role">Communications Coordinator</p>
-          <p class="overview-dates">August 2018 &ndash; Present</p>
-        </section>
-
-        <!-- EDIT: Education -->
-        <section class="overview-col" aria-labelledby="education-title">
-          <h2 id="education-title">Education</h2>
-          <hr class="divider divider--center">
-          <h3>Broward College</h3>
-          <p class="overview-role">Associate of Science in New Media Communications</p>
-          <p class="overview-dates">2020 &ndash; Present</p>
-        </section>
-
-      </div>
-    </section>
-
-    <!-- ================= SECTION 4: NAVIGATION BUTTONS ================= -->
-    <section class="overview-cta" aria-label="Continue exploring">
-      <div class="container">
-        <div class="btn-group">
-          <a class="btn btn--primary" href="projects.html">Explore My Work</a>
-          <a class="btn btn--outline" href="contact.html">Let&rsquo;s Connect</a>
+    <!-- ================= A. PROFESSIONAL INTRODUCTION ================= -->
+    <section class="resume-intro" aria-labelledby="page-title">
+      <div class="container resume-intro__grid">
+        <div class="resume-intro__text">
+          <h1 id="page-title">Jasmin Soler</h1>
+          <p class="resume-intro__role">Communications &amp; Automotive Marketing</p>
+          <hr class="divider">
+          <!-- EDIT: Professional overview paragraph -->
+          <p>I am a communications major seeking to apply the knowledge gained through my academic studies and professional experience to further develop my career and grow within the communications and marketing industry.</p>
         </div>
+
+        <!-- Headshot: assets/images/headshot.jpg (1024 x 1331 px), shown in an arched frame without cropping or filters -->
+        <figure class="resume-portrait">
+          <img src="assets/images/headshot.jpg"
+               alt="Professional portrait of Jasmin Soler."
+               width="1024" height="1331">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= C. EXPERIENCE & EDUCATION (side by side) ================= -->
+    <section class="resume-columns" aria-label="Experience and education">
+      <div class="container resume-columns__grid">
+        <div>
+          <div class="geo-divider" aria-hidden="true"><span></span></div>
+          <h2 id="experience-title">Experience</h2>
+          <!-- EDIT: Add another job by copying everything from <article> to </article> -->
+          <article class="resume-entry">
+            <h3>Warren Henry Auto Group</h3>
+            <p class="resume-entry__role">Communications Coordinator</p>
+            <p class="resume-entry__dates">August 2018 &ndash; Present</p>
+          </article>
+        </div>
+        <div>
+          <div class="geo-divider" aria-hidden="true"><span></span></div>
+          <h2 id="education-title">Education</h2>
+          <article class="resume-entry">
+            <h3>Broward College</h3>
+            <p class="resume-entry__role">Associate of Science in New Media Communications</p>
+            <p class="resume-entry__dates">2020 &ndash; Present</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= D. AREAS OF EXPERTISE ================= -->
+    <section class="resume-expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <div class="geo-divider" aria-hidden="true"><span></span></div>
+        <h2 id="expertise-title">Areas of Expertise</h2>
+        <!-- EDIT: To remove an area, delete the whole <li> line. -->
+        <ul class="expertise-list">
+          <li class="expertise-item">Corporate Communications</li>
+          <li class="expertise-item">Professional Writing</li>
+          <li class="expertise-item">Project Management</li>
+          <li class="expertise-item">Stakeholder Communications</li>
+          <li class="expertise-item">Automotive Marketing</li>
+          <li class="expertise-item">Digital Marketing</li>
+          <li class="expertise-item">AI &amp; Marketing Innovation</li>
+          <li class="expertise-item">Content Strategy</li>
+        </ul>
       </div>
     </section>
 

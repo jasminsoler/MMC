@@ -11,9 +11,9 @@ It was made for MMC2121 Writing Fundamentals for Communicators and is designed f
 
 ```
 portfolio/
-├── index.html        ← About (homepage): headshot, tagline, biography, eight areas of expertise
+├── index.html        ← About (homepage): centered welcome page: name, title, tagline, buttons and biography
 ├── projects.html     ← Selected Professional Work: five Warren Henry Auto Group projects
-├── resume.html       ← Professional Overview: introduction, experience and education
+├── resume.html       ← Professional Overview: introduction with arched portrait, experience and education side by side, areas of expertise
 ├── contact.html      ← Let's Connect: name, title, phone, email, professional interests
 ├── README.md         ← This guide
 ├── css/
@@ -22,7 +22,7 @@ portfolio/
 │   └── script.js     ← Mobile menu and footer year (no need to edit)
 └── assets/
     ├── images/
-    │   ├── headshot.jpg          ← About page portrait
+    │   ├── headshot.jpg          ← Resume page portrait (arched frame)
     │   ├── project-01.png … project-05.png   ← Project graphics (1200 × 900, 4:3)
     │   └── favicon.svg           ← Browser-tab icon
     └── documents/
@@ -50,7 +50,7 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 - Search a page for **`EDIT:`** (Ctrl+F or Cmd+F). Comments marked this way sit above the main text you might want to update.
 - Change only the words *between* tags. For example, in `<p>Some text</p>`, keep `<p>` and `</p>`.
 - **Footer:** each page has its own copy of the footer. To change your email or title everywhere at once, use **Edit → Replace in Files** in VS Code (Ctrl+Shift+H or Cmd+Shift+H). Your phone number appears only on the Contact page.
-- **Colors and fonts** are set once, at the top of `css/style.css` under **1. DESIGN VARIABLES**. `--color-champagne-deep` is a slightly deeper champagne used only for the small numerals (01–05 and i.–viii.), so they're easier to read.
+- **Colors and fonts** are set once, at the top of `css/style.css` under **1. DESIGN VARIABLES**. `--color-champagne-deep` is a slightly deeper champagne used only for the small numerals (the project numbers 01–05), so they're easier to read.
 
 ---
 
@@ -143,9 +143,9 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Create exactly four primary pages." | ✅ | About, Projects, Resume, Contact |
 | "Site title: Jasmin Soler \| Communications Portfolio" | ✅ | In the header and the homepage `<title>` |
 | "Professional hero section" / "One-sentence tagline describing who I am and what I do" | ✅ | Your approved tagline |
-| "Professional headshot placeholder" | ✅ | Replaced with your real headshot |
+| "Professional headshot placeholder" | ✅ | Your real headshot, now shown on the Resume page at your direction |
 | "Three-sentence biography addressing who I am, what I do best and what opportunities I am seeking" | ✅ | Your approved three sentences |
-| "Areas of expertise" | ✅ | Eight areas |
+| "Areas of expertise" | ✅ | Eight areas, now on the Resume page as a compact list (descriptions removed at your direction) |
 | "View My Work button" / "Contact Me button" | ✅ | |
 | "Use clearly labeled placeholders for information I have not provided." | ✅ | All information has been provided, so no placeholders remain |
 | "showcasing three to five work samples" | ⚠️ | Five samples. They are **case studies with conceptual graphics**, not original writing samples |
@@ -159,7 +159,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Do not invent project results, statistics or accomplishments." | ✅ | Results are stated only as intended objectives |
 | Resume: "Professional summary" | ⚠️ | The Professional Overview introduction serves as a short summary |
 | Resume: "Work experience" / "Education" | ✅ | |
-| Resume: "Technical skills" / "Professional skills" | ❌ | Not on the Resume page. Skills appear on the About page and in the project tags |
+| Resume: "Technical skills" / "Professional skills" | ❌ | No separate skills list. The eight Areas of Expertise on the Resume page and the project tags cover this |
 | Resume: "Certifications" | ❌ | None were provided, so none are listed |
 | Resume: "Download Resume button" / "should reference assets/documents/resume.pdf" | ❌ | Removed at your direction; there is no resume PDF |
 | Contact: "Short introductory message" | ✅ | |
@@ -176,7 +176,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Highlight the currently active page." | ✅ | |
 | "consistent footer containing my name, professional title, copyright information and optional LinkedIn and email links" | ✅ | Email included; LinkedIn was optional and removed at your direction |
 | Color palette (Navy, Ivory, Champagne, Slate, Charcoal) / "Use champagne accents sparingly." | ✅ | A deeper champagne (#8E7648) is used only for the small numerals, for readability |
-| "Headings: Cormorant Garamond" / "Body: Open Sans" / "Navigation: Open Sans with subtle letter spacing" / "Include appropriate fallback fonts." | ✅ | |
+| Typography (design direction) | ✅ | Final approved system: Bodoni Moda (headings and page titles), Cormorant Garamond (taglines and editorial accents), Libre Baskerville (body text) and Open Sans (navigation, buttons, dates and labels), loaded from Google Fonts with fallback fonts |
 | "Generous white space," "Thin decorative dividers," "Subtle hover effects," "Minimal animations," "No excessive gradients, shadows or decorative elements" | ✅ | |
 | "Responsive mobile navigation" | ✅ | |
 | "Accessible color contrast" | ✅ ⚠️ | Body text 5.2:1 to 13.9:1. The decorative numerals are now 3.6–4.0:1, which passes the 3:1 level for large text but not the 4.5:1 level for small text |
