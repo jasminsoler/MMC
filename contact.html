@@ -13,7 +13,7 @@
   <!-- Fonts: Libre Baskerville (headings and body text), Cormorant Garamond (italic accents) and Open Sans (navigation, buttons and labels) from Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Libre+Baskerville:wght@400;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
   <!-- Site stylesheet (one CSS file for all pages) -->
   <link rel="stylesheet" href="css/style.css">
@@ -48,61 +48,37 @@
 
   <main id="main">
 
-    <!-- ================= PAGE INTRODUCTION ================= -->
-    <section class="page-intro" aria-labelledby="page-title">
+    <!-- ================= CONTACT ================= -->
+    <section class="contact-page" aria-labelledby="page-title">
       <div class="container">
-        <span class="eyebrow">Correspondence</span>
         <h1 id="page-title">Let&rsquo;s Connect</h1>
-        <p class="lead">I welcome opportunities to connect with professionals in communications, automotive marketing, digital media and emerging technologies. Please feel free to reach out regarding professional opportunities, collaborations or inquiries.</p>
-      </div>
-    </section>
+        <div class="geo-divider geo-divider--narrow" aria-hidden="true"><span></span></div>
 
-    <section class="section" aria-label="Contact information">
-      <div class="container contact-grid">
+        <h2 class="contact-page__subtitle">Contact Details</h2>
+        <ul class="contact-details">
+          <li>
+            <span class="label">Name</span>
+            <span>Jasmin Soler</span>
+          </li>
+          <li>
+            <span class="label">Title</span>
+            <span>Communications &amp; Automotive Marketing</span>
+          </li>
+          <li>
+            <span class="label">Phone</span>
+            <!-- EDIT: If the number changes, update BOTH the tel: link (digits only, with +1) and the visible text -->
+            <a href="tel:+15616479954">561-647-9954</a>
+          </li>
+          <li>
+            <span class="label">Email</span>
+            <!-- EDIT: If the email changes, update BOTH the mailto: link and the visible text -->
+            <a href="mailto:solej5@mail.broward.edu">solej5@mail.broward.edu</a>
+          </li>
+        </ul>
 
-        <!-- ============ CONTACT DETAILS ============ -->
-        <div>
-          <h2>Contact Details</h2>
-          <hr class="divider">
-          <ul class="contact-details">
-            <li>
-              <span class="label">Name</span>
-              <span>Jasmin Soler</span>
-            </li>
-            <li>
-              <span class="label">Title</span>
-              <span>Communications &amp; Automotive Marketing</span>
-            </li>
-            <li>
-              <span class="label">Phone</span>
-              <!-- EDIT: If the number changes, update BOTH the tel: link (digits only, with +1) and the visible text -->
-              <a href="tel:+15616479954">561-647-9954</a>
-            </li>
-            <li>
-              <span class="label">Email</span>
-              <!-- EDIT: If the email changes, update BOTH the mailto: link and the visible text -->
-              <a href="mailto:solej5@mail.broward.edu">solej5@mail.broward.edu</a>
-            </li>
-          </ul>
-
-          <div class="btn-group">
-            <a class="btn btn--primary" href="mailto:solej5@mail.broward.edu?subject=Portfolio%20Inquiry">Email Me</a>
-          </div>
+        <div class="btn-group">
+          <a class="btn btn--primary" href="mailto:solej5@mail.broward.edu?subject=Portfolio%20Inquiry">Email Me</a>
         </div>
-
-        <!-- ============ PROFESSIONAL INTERESTS ============ -->
-        <aside class="interest-panel" aria-labelledby="interests-title">
-          <span class="eyebrow">Open To</span>
-          <h2 id="interests-title">Professional Interests</h2>
-          <ul class="plain-list">
-            <li>Strategic Communications</li>
-            <li>Automotive Marketing</li>
-            <li>Corporate Communications</li>
-            <li>Digital Marketing</li>
-            <li>Artificial Intelligence &amp; Automation</li>
-          </ul>
-        </aside>
-
       </div>
     </section>
 
