@@ -14,7 +14,7 @@ portfolio/
 ├── index.html        ← About (homepage): centered welcome page: name, tagline, View Work button and a three-sentence biography
 ├── projects.html     ← Selected Professional Work: five Warren Henry Auto Group projects
 ├── resume.html       ← Resume: introduction with arched portrait, experience and education side by side, four areas of expertise
-├── contact.html      ← Let's Connect: centered contact details (name, title, phone, email) and an Email Me button
+├── contact.html      ← Let's Connect: centered contact details (name, title, phone and email, with clickable phone and email links)
 ├── README.md         ← This guide
 ├── css/
 │   └── style.css     ← All colors, fonts and layout (one file for the whole site)
@@ -123,7 +123,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | Contact: "Professional email placeholder" | ✅ | Your real email, as a mailto link |
 | Contact: "LinkedIn profile placeholder" / "Location placeholder" | ⚠️ | Removed at your direction |
 | Contact: "Career opportunities and interests" | ⚠️ | Removed at your direction |
-| Contact: "Email Me button" | ✅ | |
+| Contact: "Email Me button" | ⚠️ | Removed at your direction; the email address and phone number remain clickable links |
 | "Do not create a contact form that falsely appears to submit messages. Use a mailto link instead." | ✅ | No form |
 
 ### Navigation, footer and design
