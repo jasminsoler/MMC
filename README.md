@@ -48,7 +48,7 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 - Search a page for **`EDIT:`** (Ctrl+F or Cmd+F). Comments marked this way sit above the main text you might want to update.
 - Change only the words *between* tags. For example, in `<p>Some text</p>`, keep `<p>` and `</p>`.
 - **Footer:** each page has its own copy of the footer. To change your email or title everywhere at once, use **Edit → Replace in Files** in VS Code (Ctrl+Shift+H or Cmd+Shift+H). Your phone number appears only on the Contact page.
-- **Colors and fonts** are set once, at the top of `css/style.css` under **1. DESIGN VARIABLES**. The final typography is Libre Baskerville (regular weight for all headings, body text and the header's "Communications Portfolio"), Cormorant Garamond (italic only for the small project numerals and the "In Development" tag) and Open Sans (navigation, buttons, dates and labels). Fonts load from Google Fonts with fallback fonts. `--color-champagne-deep` is a slightly deeper champagne used only for the small numerals (the project numbers 01–05), so they're easier to read.
+- **Colors and fonts** are set once, at the top of `css/style.css` under **1. DESIGN VARIABLES**. The final typography is Libre Baskerville (regular weight for all headings, body text and the header's "Communications Portfolio"), Cormorant Garamond (italic only for the "In Development" tag) and Open Sans (navigation, buttons, dates and labels). Fonts load from Google Fonts with fallback fonts. `--color-champagne-deep` is a slightly deeper champagne used for small accents so they're easier to read.
 
 ---
 
@@ -63,7 +63,7 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 | 05 Multi-Agent AI Marketing System | `assets/images/project-05.png` |
 
 - Each graphic is labeled **"Conceptual Illustration"** and contains no company data.
-- The Projects page has no case-study buttons or PDF links; each project is presented by its number, category, title, graphic and description (Project 05 also carries an "In Development" label). The five one-page case-study PDFs were retired from the public site and are archived privately in the local project backup.
+- The Projects page has no case-study buttons or PDF links; each project is presented by its title, graphic and description, with no number or category heading above the title (Project 05 also carries an "In Development" label). The five one-page case-study PDFs were retired from the public site and are archived privately in the local project backup.
 - Project descriptions are written as an objective, project-focused narrative that does not use the portfolio owner's name or personal pronouns. Each description is exactly five sentences; the last is the "Results & Lessons Learned" sentence.
 - **To replace a graphic:** save a new 1200 × 900 image (PNG or JPG, under 500 KB) using the same file name. If the file extension changes, update `src` in `projects.html`, then update the `alt` text to describe the new image.
 - **Project 05 status:** to remove the "In Development" label once the system is complete, delete `<p class="status-label">In Development</p>` in `projects.html`. Also update that project's graphic, which also says "In Development."
@@ -107,7 +107,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "showcasing three to five work samples" | ⚠️ | Five samples. They are **project summaries with conceptual graphics**, not original writing samples |
 | "Build five customizable project sections using the following working titles: 1. Rover on the Rocks Photo Essay 2. Automotive Blog Article 3. Press Release 4. Digital Media Campaign Proposal 5. Corporate Newsletter" | ⚠️ | Replaced, at your direction, with five Warren Henry Auto Group projects. If these working titles are required class assignments, they are **not** on the site |
 | "Project thumbnail placeholder" | ✅ | Five conceptual graphics |
-| "Project title" / "Project category" | ✅ | |
+| "Project title" / "Project category" | ⚠️ | Project title kept; the category heading and project numbers were removed at your direction for a cleaner presentation |
 | "Skills demonstrated" | ⚠️ | Removed at your direction for a cleaner presentation |
 | "Three- to five-sentence description placeholder" | ✅ | Five sentences each, the last being the approved Results & Lessons Learned sentence |
 | "View Project link" | ⚠️ | Not included, because no external project links exist |
@@ -133,11 +133,11 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Every page must have the same navigation menu: About \| Projects \| Resume \| Contact" | ✅ | |
 | "Highlight the currently active page." | ✅ | |
 | "consistent footer containing my name, professional title, copyright information and optional LinkedIn and email links" | ✅ | Email included; LinkedIn was optional and removed at your direction |
-| Color palette (Navy, Ivory, Champagne, Slate, Charcoal) / "Use champagne accents sparingly." | ✅ | A deeper champagne (#8E7648) is used only for the small numerals, for readability |
-| Typography (design direction) | ✅ | Final approved system, loaded from Google Fonts with fallback fonts: Libre Baskerville (all headings, body text and the header title), Cormorant Garamond (italic project numerals and status tag only) and Open Sans (navigation, buttons, dates and labels) |
+| Color palette (Navy, Ivory, Champagne, Slate, Charcoal) / "Use champagne accents sparingly." | ✅ | A deeper champagne (#8E7648) is used for small accents, for readability |
+| Typography (design direction) | ✅ | Final approved system, loaded from Google Fonts with fallback fonts: Libre Baskerville (all headings, body text and the header title), Cormorant Garamond (italic status tag only) and Open Sans (navigation, buttons, dates and labels) |
 | "Generous white space," "Thin decorative dividers," "Subtle hover effects," "Minimal animations," "No excessive gradients, shadows or decorative elements" | ✅ | |
 | "Responsive mobile navigation" | ✅ | |
-| "Accessible color contrast" | ✅ ⚠️ | Body text 5.2:1 to 13.9:1. The decorative numerals are now 3.6–4.0:1, which passes the 3:1 level for large text but not the 4.5:1 level for small text |
+| "Accessible color contrast" | ✅ ⚠️ | Body text 5.2:1 to 13.9:1. The deeper champagne accent is 3.6–4.0:1, which passes the 3:1 level for large text but not the 4.5:1 level for small text |
 
 ### Technical requirements
 
