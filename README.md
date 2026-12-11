@@ -63,7 +63,7 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 | 05 Multi-Agent AI Marketing System | `assets/images/project-05.png` |
 
 - Each graphic is labeled **"Conceptual Illustration"** and contains no company data.
-- The Projects page has no case-study buttons or PDF links; each project is presented by its graphic, description and skills tags. The five one-page case-study PDFs were retired from the public site and are archived privately in the local project backup.
+- The Projects page has no case-study buttons or PDF links; each project is presented by its number, category, title, graphic and description (Project 05 also carries an "In Development" label). The five one-page case-study PDFs were retired from the public site and are archived privately in the local project backup.
 - Project descriptions are written in the third person. Each description is exactly five sentences; the last is the "Results & Lessons Learned" sentence.
 - **To replace a graphic:** save a new 1200 × 900 image (PNG or JPG, under 500 KB) using the same file name. If the file extension changes, update `src` in `projects.html`, then update the `alt` text to describe the new image.
 - **Project 05 status:** to remove the "In Development" label once the system is complete, delete `<p class="status-label">In Development</p>` in `projects.html`. Also update that project's graphic, which also says "In Development."
@@ -107,7 +107,8 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "showcasing three to five work samples" | ⚠️ | Five samples. They are **project summaries with conceptual graphics**, not original writing samples |
 | "Build five customizable project sections using the following working titles: 1. Rover on the Rocks Photo Essay 2. Automotive Blog Article 3. Press Release 4. Digital Media Campaign Proposal 5. Corporate Newsletter" | ⚠️ | Replaced, at your direction, with five Warren Henry Auto Group projects. If these working titles are required class assignments, they are **not** on the site |
 | "Project thumbnail placeholder" | ✅ | Five conceptual graphics |
-| "Project title" / "Project category" / "Skills demonstrated" | ✅ | |
+| "Project title" / "Project category" | ✅ | |
+| "Skills demonstrated" | ⚠️ | Removed at your direction for a cleaner presentation |
 | "Three- to five-sentence description placeholder" | ✅ | Five sentences each, the last being the approved Results & Lessons Learned sentence |
 | "View Project link" | ⚠️ | Not included, because no external project links exist |
 | "Optional downloadable PDF link" | ⚠️ | Optional. Case-study PDFs were removed from the public site at your direction |
@@ -115,7 +116,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Do not invent project results, statistics or accomplishments." | ✅ | Results are stated only as intended objectives |
 | Resume: "Professional summary" | ⚠️ | The short introduction beneath your name serves as the summary |
 | Resume: "Work experience" / "Education" | ✅ | |
-| Resume: "Technical skills" / "Professional skills" | ❌ | No separate skills list. The four Areas of Expertise on the Resume page and the project tags cover this |
+| Resume: "Technical skills" / "Professional skills" | ❌ | No separate skills list. The four Areas of Expertise on the Resume page cover this |
 | Resume: "Certifications" | ❌ | None were provided, so none are listed |
 | Resume: "Download Resume button" / "should reference assets/documents/resume.pdf" | ❌ | Removed at your direction; there is no resume PDF |
 | Contact: "Short introductory message" | ⚠️ | Removed at your direction for a minimal page |
