@@ -25,8 +25,6 @@ portfolio/
     │   ├── headshot.jpg          ← Resume page portrait (arched frame)
     │   ├── project-01.png … project-05.png   ← Project graphics (1200 × 900, 4:3)
     │   └── favicon.svg           ← Browser-tab icon
-    └── documents/
-        └── project-01-….pdf … project-05-….pdf   ← One-page case studies
 ```
 
 The site needs no installation, frameworks, databases or build step. It runs entirely as static files.
@@ -54,25 +52,21 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 
 ---
 
-## 4. Project graphics and case studies
+## 4. Project graphics
 
-| Project | Graphic | Case study PDF |
-|---|---|---|
-| 01 Marketing Expense Restructuring | `assets/images/project-01.png` | `assets/documents/project-01-marketing-expense-restructuring.pdf` |
-| 02 Corporate Newsletter Development | `assets/images/project-02.png` | `assets/documents/project-02-corporate-newsletter-development.pdf` |
-| 03 AI-Enhanced Content Development & Web Design | `assets/images/project-03.png` | `assets/documents/project-03-ai-enhanced-content-web-design.pdf` |
-| 04 Automated Marketing & Communications Workflows | `assets/images/project-04.png` | `assets/documents/project-04-automated-marketing-workflows.pdf` |
-| 05 Multi-Agent AI Marketing System | `assets/images/project-05.png` | `assets/documents/project-05-multi-agent-ai-marketing-system.pdf` |
+| Project | Graphic |
+|---|---|
+| 01 Marketing Expense Restructuring | `assets/images/project-01.png` |
+| 02 Corporate Newsletter Development | `assets/images/project-02.png` |
+| 03 AI-Enhanced Content Development & Web Design | `assets/images/project-03.png` |
+| 04 Automated Marketing & Communications Workflows | `assets/images/project-04.png` |
+| 05 Multi-Agent AI Marketing System | `assets/images/project-05.png` |
 
-- Each graphic is labeled **"Conceptual Illustration"** and contains no company data. Each case study says it's a portfolio summary, not an internal company document.
-- Each project has one **View Case Study** link, which opens its PDF in a new tab.
-- Project descriptions and the case-study PDFs are written in the third person. Each description is exactly five sentences; the last is the "Results & Lessons Learned" sentence.
+- Each graphic is labeled **"Conceptual Illustration"** and contains no company data.
+- The Projects page has no case-study buttons or PDF links; each project is presented by its graphic, description and skills tags. The five one-page case-study PDFs were retired from the public site and are archived privately in the local project backup.
+- Project descriptions are written in the third person. Each description is exactly five sentences; the last is the "Results & Lessons Learned" sentence.
 - **To replace a graphic:** save a new 1200 × 900 image (PNG or JPG, under 500 KB) using the same file name. If the file extension changes, update `src` in `projects.html`, then update the `alt` text to describe the new image.
-- **To add a link to the real project later** (for example, a published article), add a second link inside that project's `<div class="project-links">`:
-  ```html
-  <a class="text-link" href="https://YOUR-URL" target="_blank" rel="noopener">View Project <span aria-hidden="true">&rarr;</span><span class="visually-hidden"> — PROJECT TITLE (opens in a new tab)</span></a>
-  ```
-- **Project 05 status:** to remove the "In Development" label once the system is complete, delete `<p class="status-label">In Development</p>` in `projects.html`. Also update that project's case study and graphic, which both say "In Development."
+- **Project 05 status:** to remove the "In Development" label once the system is complete, delete `<p class="status-label">In Development</p>` in `projects.html`. Also update that project's graphic, which also says "In Development."
 
 ---
 
@@ -84,7 +78,7 @@ The site is published from the `main` branch (root) of the `jasminsoler/MMC` rep
 Edit the files on your computer. In the repository, click **Add file → Upload files**, drag in the changed files (keeping the same folders), then click **Commit changes**. The site updates within a few minutes. Browsers may cache the stylesheet for about 10 minutes, so hard-refresh with Ctrl+Shift+R or Cmd+Shift+R.
 
 **Troubleshooting**
-- *Missing image or broken PDF online, but fine on your computer:* GitHub is case-sensitive, so check the file name matches exactly (all names are lowercase).
+- *Missing image online, but fine on your computer:* GitHub is case-sensitive, so check the file name matches exactly (all names are lowercase).
 - *Changes not showing:* wait 1–3 minutes, then hard-refresh.
 
 ### Submitting through D2L
@@ -110,13 +104,13 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 | "Areas of expertise" | ✅ | Four areas (Stakeholder Relations, Digital Marketing, AI & Marketing Innovation, Content Writing), now on the Resume page at your direction |
 | "View My Work button" / "Contact Me button" | ⚠️ | A single centered **View Work** button, at your direction; the Contact Me button was removed (Contact is in the navigation) |
 | "Use clearly labeled placeholders for information I have not provided." | ✅ | All information has been provided, so no placeholders remain |
-| "showcasing three to five work samples" | ⚠️ | Five samples. They are **case studies with conceptual graphics**, not original writing samples |
+| "showcasing three to five work samples" | ⚠️ | Five samples. They are **project summaries with conceptual graphics**, not original writing samples |
 | "Build five customizable project sections using the following working titles: 1. Rover on the Rocks Photo Essay 2. Automotive Blog Article 3. Press Release 4. Digital Media Campaign Proposal 5. Corporate Newsletter" | ⚠️ | Replaced, at your direction, with five Warren Henry Auto Group projects. If these working titles are required class assignments, they are **not** on the site |
 | "Project thumbnail placeholder" | ✅ | Five conceptual graphics |
 | "Project title" / "Project category" / "Skills demonstrated" | ✅ | |
 | "Three- to five-sentence description placeholder" | ✅ | Five sentences each, the last being the approved Results & Lessons Learned sentence |
-| "View Project link" | ⚠️ | Not included, because no external project links exist. Each project has a View Case Study link instead |
-| "Optional downloadable PDF link" | ✅ | One case-study PDF per project |
+| "View Project link" | ⚠️ | Not included, because no external project links exist |
+| "Optional downloadable PDF link" | ⚠️ | Optional. Case-study PDFs were removed from the public site at your direction |
 | "The project layout should remain visually consistent if I remove one or two samples." | ✅ | Tested by removing two projects; the layout stays balanced |
 | "Do not invent project results, statistics or accomplishments." | ✅ | Results are stated only as intended objectives |
 | Resume: "Professional summary" | ⚠️ | The short introduction beneath your name serves as the summary |
@@ -169,7 +163,7 @@ Compared against the original project brief, the "PROJECT: MMC2121 Professional 
 |---|---|
 | 1–4. Source code for all four pages, stylesheet, JavaScript, organized folder | ✅ |
 | 5. "Downloadable ZIP containing all website files" | ✅ |
-| 6–7. README with editing instructions and instructions for replacing images and documents | ✅ (sections 2–4) |
+| 6–7. README with editing instructions and instructions for replacing images | ✅ (sections 2–4) |
 | 8. "Step-by-step instructions for publishing through GitHub Pages" | ✅ (section 5) |
 | 9. "A checklist confirming compliance with my MMC2121 assignment requirements" | ✅ (this section) |
 | Publish to GitHub Pages | ✅ |
