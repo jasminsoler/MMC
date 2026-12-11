@@ -810,11 +810,6 @@ a:hover {
   text-align: left;
 }
 
-.contact-page .btn-group {
-  justify-content: center;
-  margin-top: var(--space-5);
-}
-
 .contact-details {
   list-style: none;
   border-top: 1px solid var(--color-rule);
@@ -989,13 +984,8 @@ a:hover {
     width: auto;
   }
 
-  .hero .btn-group,
-  .contact-page .btn-group {
+  .hero .btn-group {
     align-items: center;
-  }
-
-  .contact-page .btn {
-    width: auto;
   }
 
   .resume-portrait::before {
