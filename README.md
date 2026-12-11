@@ -64,7 +64,7 @@ The site needs no installation, frameworks, databases or build step. It runs ent
 
 - Each graphic is labeled **"Conceptual Illustration"** and contains no company data.
 - The Projects page has no case-study buttons or PDF links; each project is presented by its number, category, title, graphic and description (Project 05 also carries an "In Development" label). The five one-page case-study PDFs were retired from the public site and are archived privately in the local project backup.
-- Project descriptions are written in the third person. Each description is exactly five sentences; the last is the "Results & Lessons Learned" sentence.
+- Project descriptions are written as an objective, project-focused narrative that does not use the portfolio owner's name or personal pronouns. Each description is exactly five sentences; the last is the "Results & Lessons Learned" sentence.
 - **To replace a graphic:** save a new 1200 × 900 image (PNG or JPG, under 500 KB) using the same file name. If the file extension changes, update `src` in `projects.html`, then update the `alt` text to describe the new image.
 - **Project 05 status:** to remove the "In Development" label once the system is complete, delete `<p class="status-label">In Development</p>` in `projects.html`. Also update that project's graphic, which also says "In Development."
 
