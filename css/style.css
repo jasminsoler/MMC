@@ -24,7 +24,7 @@
   --color-navy: #14263D;        /* Primary - Midnight Navy */
   --color-ivory: #F7F4EC;       /* Background - Ivory */
   --color-champagne: #C3AF89;   /* Accent - Champagne (use sparingly) */
-  --color-champagne-deep: #8E7648; /* Deeper champagne for small numerals on ivory (accessible contrast) */
+  --color-champagne-deep: #8E7648; /* Deeper champagne accent on ivory (accessible contrast) */
   --color-slate: #59616C;       /* Secondary text - Slate */
   --color-charcoal: #252525;    /* Primary text - Charcoal */
   --color-white: #FFFFFF;
@@ -619,30 +619,6 @@ a:hover {
 
 .project:hover .project-media img {
   transform: scale(1.02);
-}
-
-.project-meta {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin-bottom: var(--space-2);
-}
-
-.project-number {
-  font-family: var(--font-accent);
-  font-size: 1.3rem;
-  font-weight: 600;
-  font-style: italic;
-  color: var(--color-champagne-deep);
-}
-
-.project-category {
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: var(--color-slate);
 }
 
 /* Small status tag, e.g. "In Development" */
